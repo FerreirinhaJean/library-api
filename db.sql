@@ -3,9 +3,11 @@ CREATE TABLE users
     id       uuid         NOT NULL,
     username varchar(120) not null unique,
     password varchar(300) not null,
+    email varchar(180) not null unique,
     roles    varchar[],
     CONSTRAINT users_pkey primary key (id)
 );
+
 
 CREATE TABLE authors
 (

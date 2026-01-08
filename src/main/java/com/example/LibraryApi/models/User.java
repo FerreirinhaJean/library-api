@@ -26,8 +26,10 @@ public class User {
     @Column(nullable = false)
     private String password;
 
+    @Column(unique = true, nullable = false)
+    private String email;
+
     @Type(ListArrayType.class)
     @Column(columnDefinition = "varchar[]", name = "roles")
     private List<String> roles;
-
 }

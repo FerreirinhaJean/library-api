@@ -16,7 +16,6 @@ public class AuditorAwareImpl implements AuditorAware<UUID> {
     public Optional<UUID> getCurrentAuditor() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
         CustomUserDetails userDetails = (CustomUserDetails) authentication.getPrincipal();
-
         return Optional.ofNullable(userDetails.getId());
     }
 }
